@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf5">
+  <meta name="description" content="Portofolio Muhammad Arifin Ilham Siregar, web developer.">
+  <title>Muhammad Arifin Ilham Siregar — Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#beranda" aria-label="Muhammad Arifin Ilham Siregar, ke beranda">mais<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Buka menu">
+      <span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Navigasi utama">
+      <a href="#karya">Karya</a>
+      <a href="#tentang">Tentang</a>
+      <a class="nav-contact" href="#kontak">Mari ngobrol <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="beranda">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> WEB DEVELOPER</p>
+        <h1>Digital yang<br>terasa <em>dekat.</em></h1>
+        <p class="hero-intro">Saya Muhammad Arifin Ilham Siregar, web developer yang membangun pengalaman digital yang cepat, jelas, dan nyaman digunakan.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#karya">Lihat karya <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#kontak">Ada proyek? Mari bicara <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span><span>Berbasis di Indonesia, terbuka untuk kolaborasi.</span></div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1100&q=85" alt="Kamera sebagai objek foto utama portofolio" fetchpriority="high">
+        <div class="image-caption"><span>MUHAMMAD ARIFIN ILHAM SIREGAR</span><span>WEB DEVELOPER / 2026</span></div>
+        <div class="hero-sticker" aria-hidden="true"><span>DIBUAT DENGAN</span><strong>NIAT.</strong></div>
+      </div>
+      <a class="scroll-cue" href="#karya" aria-label="Gulir ke karya"><span></span> GULIR UNTUK MENJELAJAH</a>
+    </section>
+
+    <section class="work-section" id="karya">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow">01 / KONSEP PERSONAL</p><h2>Ide yang sedang <em>tumbuh.</em></h2></div>
+          <p class="section-aside">Eksplorasi antarmuka, interaksi,<br>dan implementasi web.</p>
+        </div>
+        <div class="project-toolbar">
+          <p><span id="project-count">03</span> PROYEK TERPILIH</p>
+          <div class="filters" role="group" aria-label="Filter proyek">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Semua</button>
+            <button class="filter-button" type="button" data-filter="design" aria-pressed="false">Desain</button>
+            <button class="filter-button" type="button" data-filter="development" aria-pressed="false">Development</button>
+          </div>
+        </div>
+        <div class="project-grid">
+          <article class="project-card" data-category="design">
+            <a class="project-image project-image-tall" href="#kontak" aria-label="Diskusikan konsep finansial">
+              <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1200&q=85" alt="Eksplorasi visual identitas merek di atas meja kerja" loading="lazy">
+              <span class="image-index">01</span><span class="project-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-meta"><div><h3>Konsep Finansial</h3><p>Eksplorasi antarmuka layanan keuangan.</p></div><span>KONSEP</span></div>
+            <div class="project-tags"><span>KONSEP PERSONAL</span><span>PRODUCT DESIGN</span></div>
+          </article>
+          <article class="project-card project-offset" data-category="development">
+            <a class="project-image project-image-wide" href="#kontak" aria-label="Diskusikan konsep Cerita Rasa">
+              <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1200&q=85" alt="Hidangan segar dengan bahan lokal berwarna-warni" loading="lazy">
+              <span class="image-index">02</span><span class="project-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-meta"><div><h3>Cerita Rasa</h3><p>Konsep website untuk eksplorasi kuliner lokal.</p></div><span>KONSEP</span></div>
+            <div class="project-tags"><span>KONSEP PERSONAL</span><span>WEB DEVELOPMENT</span></div>
+          </article>
+          <article class="project-card" data-category="design">
+            <a class="project-image project-image-wide" href="#kontak" aria-label="Diskusikan konsep Langkah">
+              <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=1200&q=85" alt="Pelari berlatih di jalan terbuka saat matahari terbit" loading="lazy">
+              <span class="image-index">03</span><span class="project-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-meta"><div><h3>Langkah</h3><p>Konsep aplikasi untuk kebiasaan aktif.</p></div><span>KONSEP</span></div>
+            <div class="project-tags"><span>KONSEP PERSONAL</span><span>RESPONSIVE UI</span></div>
+          </article>
+        </div>
+        <p class="work-footnote">Punya tantangan yang mirip? <a href="#kontak">Mari pecahkan bersama <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </section>
+
+    <section class="about-section" id="tentang">
+      <div class="section-wrap about-layout">
+        <div class="about-title"><p class="eyebrow">02 / SEDIKIT TENTANG SAYA</p><h2>Rasa ingin tahu<br>adalah <em>kompas.</em></h2></div>
+        <div class="about-copy">
+          <p class="about-lead">Saya membangun website yang cepat, mudah dipahami, dan nyaman dibuka di berbagai ukuran layar.</p>
+          <p>Fokus saya ada pada struktur yang rapi, antarmuka yang mudah digunakan, serta implementasi yang menjaga website tetap ringan. Setiap proyek dimulai dari kebutuhan nyata dan diuji di berbagai perangkat.</p>
+          <div class="skills-row"><span>FRONT-END</span><span>RESPONSIVE DESIGN</span><span>UI IMPLEMENTATION</span><span>WEB PERFORMANCE</span></div>
+          <div class="about-bottom"><div><strong>01</strong><span>RESPONSIF</span></div><div><strong>02</strong><span>MUDAH DIGUNAKAN</span></div><div><strong>03</strong><span>RINGAN & CEPAT</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-wrap" id="kontak">
+      <p class="eyebrow">03 / BAB BERIKUTNYA</p>
+      <div class="contact-main"><h2>Ada yang ingin<br><em>kita buat?</em></h2><div class="contact-actions"><a class="contact-link" href="mailto:ilhamsiregar3286@gmail.com">Kirim email <span aria-hidden="true">↗</span></a><a class="whatsapp-link" href="https://wa.me/62895328548914" target="_blank" rel="noopener noreferrer">WhatsApp +62 895 3285 8914 <span aria-hidden="true">↗</span></a></div></div>
+      <div class="contact-bottom"><span>Terbuka untuk proyek dan kolaborasi.</span><a href="mailto:ilhamsiregar3286@gmail.com">ILHAMSIREGAR3286@GMAIL.COM</a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="wordmark" href="#beranda">mais<span>.</span></a><span>MUHAMMAD ARIFIN ILHAM SIREGAR · 2026</span><a href="#beranda">KEMBALI KE ATAS ↑</a></footer>
+</body>
+</html>
